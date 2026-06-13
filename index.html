@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bill Counter Global | Contadoras y clasificadoras de billetes</title>
+  <meta name="description" content="Contadoras de billetes, clasificadoras y detectores de falsos. Asesoramiento técnico, soporte y equipos para comercios, mayoristas, bancos y empresas.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Bill Counter Global", "url": "https://billcounterglobal.com", "telephone": "+54 9 11 2321-5871", "email": "info@billcounter.com.ar", "areaServed": "Argentina", "description": "Venta, asesoramiento y soporte técnico de contadoras y clasificadoras de billetes."}</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Bill Counter Global">
+      <span class="logo-mark">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M23 32h50c19 0 31 11 31 28s-12 28-31 28H23V32zm23 18v20h24c7 0 12-4 12-10s-5-10-12-10H46z" fill="currentColor"/><path d="M74 32l23 28-23 28h-19l23-28-23-28h19z" fill="#06130c" opacity=".9"/></svg>
+      </span>
+      <span>Bill Counter Global<small>cash handling systems</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#diagnostico">Diagnóstico</a>
+      <a href="index.html#productos">Equipos</a>
+      <a href="comparativa.html">Comparativa</a>
+      <a href="servicio-tecnico.html">Soporte</a>
+      <a href="guia-de-compra.html">Guía</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn secondary" href="tel:+541123215871">Llamar</a>
+      <a class="btn primary" href="https://wa.me/5491123215871?text=Hola%2C%20quiero%20asesoramiento%20sobre%20contadoras%20de%20billetes">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">Venta + criterio técnico + soporte</span>
+      <h1>Contadoras que no se eligen por foto.</h1>
+      <p class="lead">La mayoría compra por precio y después paga en errores de caja, falsos positivos, atascos y equipos sin repuesto. En Bill Counter Global te recomendamos el sistema correcto según tu volumen real de efectivo.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#diagnostico">Recomendar equipo</a>
+        <a class="btn ghost" href="guia-de-compra.html">Leer guía de compra</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-pill"><strong>1 y 2 bolsillos</strong>Conteo, rechazo y control</div>
+        <div class="trust-pill"><strong>UV / MG / IR</strong>Detección según necesidad</div>
+        <div class="trust-pill"><strong>Soporte local</strong>Diagnóstico y reparación</div>
+      </div>
+    </div>
+    <div class="machine-panel">
+      <span class="badge green">Sistema de efectivo</span>
+      <div class="machine"><div class="bill"></div><div class="slot"></div></div>
+      <div class="data-card">
+        <div class="data-row"><span>Uso ideal</span><strong>Comercio / mayorista / caja</strong></div>
+        <div class="data-row"><span>Decisión correcta</span><strong>Por volumen, no por precio</strong></div>
+        <div class="data-row"><span>Consulta</span><strong>WhatsApp técnico</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="diagnostico">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Decime tu operación y te digo qué comprar.</h2>
+        <p>No todos necesitan una clasificadora. No todos pueden resolver con una contadora básica. El equipo correcto depende del volumen, del riesgo de falsos y del tipo de caja.</p>
+      </div>
+    </div>
+    <div class="recommender">
+      <div>
+        <div class="form-grid">
+          <label>Tipo de negocio
+            <select id="business">
+              <option value="comercio">Comercio / local</option>
+              <option value="mayorista">Mayorista</option>
+              <option value="financiera">Financiera / cobranza</option>
+              <option value="banco">Banco / entidad</option>
+              <option value="estacion">Estación de servicio</option>
+            </select>
+          </label>
+          <label>Volumen diario
+            <select id="volume">
+              <option value="bajo">Bajo / medio</option>
+              <option value="alto">Alto</option>
+            </select>
+          </label>
+          <label>Riesgo de falsos
+            <select id="counterfeit">
+              <option value="normal">Normal</option>
+              <option value="alto">Alto / frecuente</option>
+            </select>
+          </label>
+          <label>Necesidad principal
+            <select id="speed">
+              <option value="contar">Contar más rápido</option>
+              <option value="controlar">Controlar errores</option>
+              <option value="automatizar">Automatizar caja</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="recommendation" class="result"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="warning">
+      <div>
+        <span class="badge gold">Advertencia real</span>
+        <h3>Una contadora barata puede salir cara.</h3>
+      </div>
+      <div>
+        <p>El problema no es solo que cuente. El problema es qué hace con billetes gastados, mezclados, doblados, húmedos o dudosos. Una máquina que se traba, rechaza de más o no tiene repuesto no ahorra tiempo: lo cambia por conflicto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="productos">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Equipos por necesidad real.</h2>
+        <p>Cuatro líneas para resolver operaciones distintas. La recomendación sale del uso, no del catálogo.</p>
+      </div>
+    </div>
+    <div class="products">
+      <article class="product">
+        <span class="badge">Entrada profesional</span>
+        <h3>Contadoras 1 bolsillo</h3>
+        <p>Para comercios y cajas que necesitan velocidad, suma y detección básica o avanzada.</p>
+        <div class="specs">
+          <div class="spec"><span>Uso</span><strong>Comercio</strong></div>
+          <div class="spec"><span>Clave</span><strong>Rapidez</strong></div>
+          <div class="spec"><span>Sensores</span><strong>UV / MG / IR</strong></div>
+        </div>
+        <a class="btn secondary" href="contadoras-de-billetes.html">Ver línea</a>
+      </article>
+      <article class="product">
+        <span class="badge green">Mayor control</span>
+        <h3>Contadoras 2 bolsillos</h3>
+        <p>Para alto volumen: separan billetes dudosos sin cortar completamente el proceso.</p>
+        <div class="specs">
+          <div class="spec"><span>Uso</span><strong>Mayorista</strong></div>
+          <div class="spec"><span>Clave</span><strong>Continuidad</strong></div>
+          <div class="spec"><span>Ventaja</span><strong>Rechazo separado</strong></div>
+        </div>
+        <a class="btn secondary" href="clasificadoras-de-billetes.html">Ver equipos</a>
+      </article>
+      <article class="product">
+        <span class="badge gold">Caja profesional</span>
+        <h3>Clasificadoras</h3>
+        <p>Para ordenar, validar, separar y reducir diferencias en operaciones intensivas.</p>
+        <div class="specs">
+          <div class="spec"><span>Uso</span><strong>Alto caudal</strong></div>
+          <div class="spec"><span>Clave</span><strong>Clasificación</strong></div>
+          <div class="spec"><span>Beneficio</span><strong>Menos error</strong></div>
+        </div>
+        <a class="btn secondary" href="clasificadoras-de-billetes.html">Ver línea</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Comparación sin maquillaje.</h2>
+        <p>La diferencia entre equipos no está solo en la velocidad. Está en el comportamiento con billetes reales y en la respuesta cuando falla.</p>
+      </div>
+      <a class="btn secondary" href="comparativa.html">Ver comparativa completa</a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Variable</th><th>Básicas genéricas</th><th>Profesionales</th><th>Clasificadoras</th></tr></thead>
+        <tbody>
+          <tr><td>Volumen ideal</td><td>Bajo</td><td>Medio / alto</td><td>Alto / intensivo</td></tr>
+          <tr><td>Billetes dudosos</td><td>Interrumpen el flujo</td><td>Mejor detección</td><td>Separación y control</td></tr>
+          <tr><td>Mantenimiento</td><td>Limitado</td><td>Reparable</td><td>Necesita soporte técnico</td></tr>
+          <tr><td>Compra inteligente</td><td>Precio</td><td>Uso real</td><td>Proceso completo</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cards">
+      <div class="card"><span class="badge green">Soporte</span><h3>Reparamos lo que otros descartan.</h3><p>Diagnóstico técnico, limpieza, sensores, arrastre, calibración y fallas comunes de conteo.</p></div>
+      <div class="card"><span class="badge">Criterio</span><h3>No todo comercio necesita lo mismo.</h3><p>Un kiosco, una financiera y una estación de servicio no compran la misma máquina.</p></div>
+      <div class="card"><span class="badge gold">Caja</span><h3>El error caro no siempre se ve.</h3><p>Billetes mezclados, falsos positivos y atascos consumen tiempo de caja todos los días.</p></div>
+      <div class="card"><span class="badge">Argentina</span><h3>Atención local.</h3><p>Asesoramiento, disponibilidad y envíos a coordinar en todo el país.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Preguntas que definen la compra.</h2>
+        <p>Antes de elegir modelo, hay que entender el problema.</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details open><summary>¿Contadora o clasificadora?</summary><p>Si solo necesitás contar, una contadora puede alcanzar. Si necesitás separar, validar y ordenar por denominación, conviene una clasificadora.</p></details>
+      <details><summary>¿Qué sensores importan?</summary><p>UV, MG e IR ayudan a detectar billetes dudosos. La eficacia depende del equipo, calibración y estado de los billetes.</p></details>
+      <details><summary>¿Por qué se traban?</summary><p>Por suciedad, rodillos gastados, billetes deteriorados, sensores sucios, mala calibración o baja calidad del sistema de arrastre.</p></details>
+      <details><summary>¿Conviene comprar por precio?</summary><p>Solo si el uso es bajo. En alto volumen, el costo real está en interrupciones, errores, mantenimiento y falta de soporte.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>No compres una máquina. Comprá una decisión correcta.</h2>
+        <p>Mandanos tu tipo de negocio, volumen diario aproximado y si tenés problemas con falsos. Te respondemos con una recomendación concreta.</p>
+      </div>
+      <a class="btn primary" href="https://wa.me/5491123215871?text=Hola%2C%20necesito%20que%20me%20recomienden%20una%20contadora%20o%20clasificadora%20según%20mi%20negocio">Consultar ahora</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">
+        <span class="logo-mark"><svg viewBox="0 0 120 120"><path d="M23 32h50c19 0 31 11 31 28s-12 28-31 28H23V32zm23 18v20h24c7 0 12-4 12-10s-5-10-12-10H46z" fill="currentColor"/><path d="M74 32l23 28-23 28h-19l23-28-23-28h19z" fill="#06130c" opacity=".9"/></svg></span>
+        <span>Bill Counter Global<small>Argentina</small></span>
+      </a>
+      <p>Contadoras, clasificadoras y soluciones para manejo de efectivo. No vendemos solo máquinas: recomendamos el sistema correcto para cada operación.</p>
+      <p><strong>WhatsApp:</strong> +54 9 11 2321-5871<br><strong>Email:</strong> info@billcounter.com.ar</p>
+    </div>
+    <div>
+      <strong>Equipos</strong>
+      <a href="contadoras-de-billetes.html">Contadoras</a>
+      <a href="clasificadoras-de-billetes.html">Clasificadoras</a>
+      <a href="detectores-billetes-falsos.html">Detectores</a>
+    </div>
+    <div>
+      <strong>Decisión</strong>
+      <a href="guia-de-compra.html">Guía de compra</a>
+      <a href="comparativa.html">Comparativa</a>
+      <a href="index.html#diagnostico">Recomendador</a>
+    </div>
+    <div>
+      <strong>Soporte</strong>
+      <a href="servicio-tecnico.html">Servicio técnico</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="index.html#faq">Preguntas frecuentes</a>
+    </div>
+  </div>
+  <div class="container copy">© Bill Counter Global. Atención en Argentina. La disponibilidad, garantía y especificaciones pueden variar según equipo.</div>
+</footer>
+<a class="sticky-wa" href="https://wa.me/5491123215871?text=Hola%2C%20quiero%20asesoramiento%20técnico%20sobre%20contadoras" aria-label="WhatsApp">WA</a>
+<script src="app.js"></script>
+
+</body>
+</html>
